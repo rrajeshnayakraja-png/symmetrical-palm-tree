@@ -1,0 +1,120 @@
+{
+  "columns": [
+    {
+      "label": "Section Code",
+      "options": "Tax Withholding Category",
+      "fieldname": "section_code",
+      "fieldtype": "Link",
+      "width": 90,
+      "id": "section_code",
+      "name": "Section Code",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "Supplier",
+      "fieldname": "party",
+      "fieldtype": "Dynamic Link",
+      "options": "party_type",
+      "width": 180,
+      "id": "party",
+      "name": "Supplier",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "Pan",
+      "fieldname": "pan",
+      "fieldtype": "Data",
+      "width": 60,
+      "id": "pan",
+      "name": "Pan",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "Transaction Type",
+      "fieldname": "transaction_type",
+      "width": 130,
+      "id": "transaction_type",
+      "name": "Transaction Type",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "Reference No.",
+      "fieldname": "ref_no",
+      "fieldtype": "Dynamic Link",
+      "options": "transaction_type",
+      "width": 180,
+      "id": "ref_no",
+      "name": "Reference No.",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "Date of Transaction",
+      "fieldname": "transaction_date",
+      "fieldtype": "Date",
+      "width": 100,
+      "id": "transaction_date",
+      "name": "Date of Transaction",
+      "editable": false
+    },
+    {
+      "label": "Supplier Invoice No",
+      "fieldname": "supplier_invoice_no",
+      "fieldtype": "Data",
+      "width": 120,
+      "id": "supplier_invoice_no",
+      "name": "Supplier Invoice No",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "Supplier Invoice Date",
+      "fieldname": "supplier_invoice_date",
+      "fieldtype": "Date",
+      "width": 120,
+      "id": "supplier_invoice_date",
+      "name": "Supplier Invoice Date",
+      "editable": false
+    },
+    {
+      "label": "Base Total",
+      "fieldname": "base_total",
+      "fieldtype": "Float",
+      "width": 120,
+      "id": "base_total",
+      "name": "Base Total",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "TDS Amount",
+      "fieldname": "tax_amount",
+      "fieldtype": "Float",
+      "width": 120,
+      "id": "tax_amount",
+      "name": "TDS Amount",
+      "editable": false,
+      "compareValue": null
+    },
+    {
+      "label": "TDS Rate %",
+      "fieldname": "rate",
+      "fieldtype": "Percent",
+      "width": 60,
+      "id": "rate",
+      "name": "TDS Rate %",
+      "editable": false,
+      "compareValue": null
+    }
+  ],
+  "filters": {
+    "company": "eFRA Industries LLP",
+    "party_type": "Supplier",
+    "from_date": "2025-04-01",
+    "to_date": "2026-03-31"
+  }
+}
